@@ -1,0 +1,11 @@
+{
+  "name": "saucedemo-cypress",
+  "version": "1.0.0",
+  "description": "test cypress saucedemo",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm cypress open"
+  },
+  "author": "rendi",
+  "license": "ISC"
+}
